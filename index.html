@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Who Decides What to Draw? — Aven-Le Zhou</title>
+  <meta name="author" content="Dr. Aven-Le Zhou">
+  <meta name="description" content="Aven-Le Zhou revisits early computer art to ask how artists work with AI, from the first drawing instruction to the moment ink meets paper.">
+  <link rel="canonical" href="https://www.aven.cc/Drawing-with-AI/">
+  <meta property="og:title" content="Who Decides What to Draw?">
+  <meta property="og:description" content="Aven-Le Zhou revisits early computer art to ask how artists work with AI, from the first drawing instruction to the moment ink meets paper.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://www.aven.cc/Drawing-with-AI/assets/plotter.webp">
+  <meta property="og:image:alt" content="A pen plotter drawing a fan of lines. AI-generated illustration.">
+  <meta property="og:url" content="https://www.aven.cc/Drawing-with-AI/">
+  <link rel="icon" href="assets/icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="page.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <a href="#top">Natural Language, Code and Machines</a>
+    <span>Ongoing project</span>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <h1 id="title">Who Decides <br>What to Draw?</h1>
+        <p class="lead">I asked ChatGPT to turn a drawing instruction into code. Then I asked it to invent an instruction of its own. That shift led me back to the early computer art I teach.</p>
+        <p class="byline"><a href="https://www.aven.cc/">Dr. Aven-Le Zhou</a> <span>United Arab Emirates University</span></p>
+      </div>
+      <figure>
+        <a class="enlarge" href="assets/plotter.webp" data-title="A pen plotter at work · AI-generated illustration" aria-label="Enlarge A pen plotter at work · AI-generated illustration">
+            <img src="assets/plotter.webp" width="1536" height="1024" fetchpriority="high" alt="A vertical pen in a plotter carriage traces overlapping fans of black and blue lines.">
+          </a>
+        <figcaption>A pen plotter at work · AI-generated illustration</figcaption>
+      </figure>
+    </section>
+
+    <nav aria-label="Project sections">
+      <a href="#progen"><b>01</b> ProGen #65 <span aria-hidden="true">↓</span></a>
+      <a href="#drawings"><b>02</b> Nees and Nake <span aria-hidden="true">↓</span></a>
+      <a href="#ink"><b>03</b> AIR++ <span aria-hidden="true">↓</span></a>
+    </nav>
+
+    <div class="gallery">
+      <section id="progen" aria-labelledby="progen-title">
+        <header>
+          <div class="label">01 <span>ProGen #65</span></div>
+          <h2 id="progen-title">One instruction, two drawings</h2>
+        </header>
+        <figure>
+          <div class="pair">
+            <a class="enlarge" href="assets/progen-artist.webp" data-title="ProGen #65 · Code by Aven-Le Zhou" aria-label="Enlarge ProGen #65 · Code by Aven-Le Zhou">
+            <img src="assets/progen-artist.webp" width="1320" height="1213" loading="lazy" alt="Broad orange, pink, violet and yellow curves weave densely across a dark frame.">
+          </a>
+            <a class="enlarge" href="assets/progen-gpt.webp" data-title="ProGen #65 · Code by ChatGPT" aria-label="Enlarge ProGen #65 · Code by ChatGPT">
+            <img src="assets/progen-gpt.webp" width="1320" height="1320" loading="lazy" alt="Fine red, green, blue and yellow lines cross a white square with a pale border.">
+          </a>
+          </div>
+          <figcaption class="pair"><span>Code by Aven-Le Zhou</span><span>Code by ChatGPT</span></figcaption>
+        </figure>
+        <div class="copy">
+          <p>For <em>ProGen #65</em>, ChatGPT and I each wrote a program to interpret Sol LeWitt’s <a href="https://www.nga.gov/artworks/118039-wall-drawing-65-lines-not-short-not-straight-crossing-and-touching-drawn-random-using-four-colors" data-source="S47" target="_blank" rel="noopener"><em>Wall Drawing #65</em></a>. LeWitt called for “maximum density.” ChatGPT translated those two words into 2,000 curves. My broader strokes left less white space between the lines.</p>
+        </div>
+      </section>
+
+      <section id="drawings" aria-labelledby="drawings-title">
+        <header>
+          <div class="label">02 <span>Nees and Nake</span></div>
+          <h2 id="drawings-title">When does a grid come apart?</h2>
+        </header>
+        <figure>
+          <div class="pair">
+            <a class="enlarge" href="assets/grid.svg" data-title="Grid displacement · Illustrative variation after Georg Nees" aria-label="Enlarge Grid displacement · Illustrative variation after Georg Nees">
+            <img src="assets/grid.svg" width="600" height="600" loading="lazy" alt="A square grid breaks into a ring of tilted squares around a still centre.">
+          </a>
+            <a class="enlarge" href="assets/lines.svg" data-title="Line spacing · Illustrative variation after Frieder Nake" aria-label="Enlarge Line spacing · Illustrative variation after Frieder Nake">
+            <img src="assets/lines.svg" width="600" height="600" loading="lazy" alt="Four groups of brown and black straight lines fan out and overlap.">
+          </a>
+          </div>
+          <figcaption>Illustrative variations after Georg Nees’s <a href="https://onlinekatalog.kunsthalle-bremen.de/DE-MUS-027614/object/11801" data-source="S106" target="_blank" rel="noopener"><em>Schotter</em></a> and Frieder Nake’s <a href="https://www.lerandom.art/editorial/frieder-nake-on-machinic-miracles" data-source="S145" target="_blank" rel="noopener"><em>Geradenscharen, 12/7/65 Nr. 21</em></a>.</figcaption>
+        </figure>
+        <div class="copy">
+          <p>In Georg Nees’s <em>Schotter</em>, squares gradually slip out of alignment. In Frieder Nake’s <em>Geradenscharen</em>, I’m drawn to the changing spaces between straight lines.</p>
+          <p>What if the grid unravelled from the centre? A language model could suggest that idea, turn it into an instruction or write the code that moves each square.</p>
+        </div>
+      </section>
+
+      <section id="ink" aria-labelledby="ink-title">
+        <header>
+          <div class="label">03 <span>AIR++</span></div>
+          <h2 id="ink-title">When two lines meet</h2>
+        </header>
+        <figure>
+          <svg class="study" viewBox="0 0 1100 440" role="img" aria-labelledby="study-title study-desc">
+            <title id="study-title">One set of paths, two line widths</title>
+            <desc id="study-desc">Two fans of straight lines follow the same paths. As simulated ink spreads on the right, the white gaps close at the narrow ends.</desc>
+            <defs>
+              <path id="fan" d="M76.0 50.0L485.0 49.0 M459.0 390.0L50.0 391.0 M74.4 61.3L483.8 52.6 M460.6 378.7L51.2 387.4 M72.8 72.7L482.6 56.2 M462.2 367.3L52.4 383.8 M71.2 84.0L481.3 59.8 M463.8 356.0L53.7 380.2 M69.6 95.3L480.1 63.4 M465.4 344.7L54.9 376.6 M67.9 106.7L478.9 67.1 M467.1 333.3L56.1 372.9 M66.3 118.0L477.7 70.7 M468.7 322.0L57.3 369.3 M64.7 129.3L476.4 74.3 M470.3 310.7L58.6 365.7 M63.1 140.7L475.2 77.9 M471.9 299.3L59.8 362.1 M61.5 152.0L474.0 81.5 M473.5 288.0L61.0 358.5 M59.9 163.3L472.8 85.1 M475.1 276.7L62.2 354.9 M58.3 174.7L471.6 88.7 M476.7 265.3L63.4 351.3 M56.7 186.0L470.3 92.3 M478.3 254.0L64.7 347.7 M55.1 197.3L469.1 95.9 M479.9 242.7L65.9 344.1 M53.4 208.7L467.9 99.6 M481.6 231.3L67.1 340.4 M51.8 220.0L466.7 103.2 M483.2 220.0L68.3 336.8 M50.2 231.3L465.4 106.8 M484.8 208.7L69.6 333.2 M48.6 242.7L464.2 110.4 M486.4 197.3L70.8 329.6 M47.0 254.0L463.0 114.0 M488.0 186.0L72.0 326.0" fill="none" stroke-linecap="round"/>
+            </defs>
+            <rect width="535" height="440" fill="#f8f7f2"/>
+            <rect x="565" width="535" height="440" fill="#f8f7f2"/>
+            <use href="#fan" stroke="#181918" stroke-width="2.2"/>
+            <use href="#fan" x="565" stroke="#181918" stroke-width="5.3" id="spread-lines"/>
+          </svg>
+          <figcaption class="pair"><span>Plotter paths</span><span>Simulated ink spread</span></figcaption>
+          <div class="adjustment" hidden>
+            <label for="spread">Ink spread</label>
+            <input type="range" min="0" max="100" value="50" step="1" id="spread">
+            <output for="spread">50%</output>
+            <button type="button" id="reset">Reset</button>
+          </div>
+        </figure>
+        <div class="copy">
+          <p>In <a href="https://www.aven.cc/AIR-plus-plus/" data-source="S144" target="_blank" rel="noopener"><em>AIR++</em></a>, I’m exploring how a mark on paper might change a rule I develop with AI. My next step is to have a plotter trace the same paths on different papers.</p>
+          <p>If ink spreads until two lines meet, do I widen the gap or make that meeting the point of the next drawing?</p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <a href="https://www.aven.cc/">Aven-Le Zhou <span aria-hidden="true">↗</span></a>
+    <div><a href="https://www.aven.cc/AIR-plus-plus/" data-source="S144" target="_blank" rel="noopener">AIR++ <span aria-hidden="true">↗</span></a><a href="#top">Back to top ↑</a></div>
+  </footer>
+  <dialog aria-label="Image viewer">
+    <button class="close" aria-label="Close image" autofocus>×</button>
+    <figure><img alt=""><figcaption aria-live="polite"></figcaption></figure>
+    <div class="controls">
+      <button class="prev" aria-label="Previous image">←</button><output aria-label="Image number"></output><button class="next" aria-label="Next image">→</button>
+    </div>
+  </dialog>
+</body>
+</html>
