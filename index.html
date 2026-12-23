@@ -3,125 +3,255 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Who Decides What to Draw? — Aven-Le Zhou</title>
+  <title>Drawing after Nees and Nake — Can You See the Rule? | Aven-Le Zhou</title>
   <meta name="author" content="Dr. Aven-Le Zhou">
-  <meta name="description" content="Aven-Le Zhou revisits early computer art to ask how artists work with AI, from the first drawing instruction to the moment ink meets paper.">
+  <meta name="description" content="Aven-Le Zhou studies how Georg Nees’s squares fall out of line and how Frieder Nake’s straight lines form a curve. Explore both drawings through interactive variations.">
   <link rel="canonical" href="https://www.aven.cc/Drawing-with-AI/">
-  <meta property="og:title" content="Who Decides What to Draw?">
-  <meta property="og:description" content="Aven-Le Zhou revisits early computer art to ask how artists work with AI, from the first drawing instruction to the moment ink meets paper.">
+  <meta property="og:title" content="Drawing after Nees and Nake — Can You See the Rule?">
+  <meta property="og:description" content="Aven-Le Zhou studies how Georg Nees’s squares fall out of line and how Frieder Nake’s straight lines form a curve. Explore both drawings through interactive variations.">
   <meta property="og:type" content="article">
-  <meta property="og:image" content="https://www.aven.cc/Drawing-with-AI/assets/plotter.webp">
-  <meta property="og:image:alt" content="A pen plotter drawing a fan of lines. AI-generated illustration.">
+  <meta property="og:image" content="https://www.aven.cc/Drawing-with-AI/assets/preview.webp">
+  <meta property="og:image:alt" content="A grid of tumbling squares beside a fan of straight lines. A new illustration after Georg Nees and Frieder Nake.">
   <meta property="og:url" content="https://www.aven.cc/Drawing-with-AI/">
-  <link rel="icon" href="assets/icon.svg">
-  <link rel="stylesheet" href="style.css">
-  <script src="page.js" defer></script>
+  <link rel="icon" href="assets/icon.svg?v=2">
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="page.js?v=2" defer></script>
 </head>
 <body id="top">
   <header class="site-header">
-    <a href="#top">Natural Language, Code and Machines</a>
+    <a href="#top">Drawing after Nees and Nake</a>
     <span>Ongoing project</span>
   </header>
   <main>
     <section class="intro" aria-labelledby="title">
       <div>
-        <h1 id="title">Who Decides <br>What to Draw?</h1>
-        <p class="lead">I asked ChatGPT to turn a drawing instruction into code. Then I asked it to invent an instruction of its own. That shift led me back to the early computer art I teach.</p>
+        <h1 id="title">Can You See <br>the Rule?</h1>
+        <p class="lead">I’m tracing the decisions behind two early plotter drawings, Georg Nees’s <em>Schotter</em> and Frieder Nake’s <em>Geradenscharen</em>. In <a href="https://www.aven.cc/AIR-plus-plus/#instruction" data-source="S144" target="_blank" rel="noopener"><em>ProGen #65</em></a>, ChatGPT and I wrote different programs from the same instruction. Here I start with the marks and work backwards.</p>
         <p class="byline"><a href="https://www.aven.cc/">Dr. Aven-Le Zhou</a> <span>United Arab Emirates University</span></p>
       </div>
       <figure>
-        <a class="enlarge" href="assets/plotter.webp" data-title="A pen plotter at work · AI-generated illustration" aria-label="Enlarge A pen plotter at work · AI-generated illustration">
-            <img src="assets/plotter.webp" width="1536" height="1024" fetchpriority="high" alt="A vertical pen in a plotter carriage traces overlapping fans of black and blue lines.">
+        <a class="enlarge" href="assets/grid-and-fan.svg" data-title="A grid and a fan · Illustration after Nees and Nake" aria-label="Enlarge A grid and a fan · Illustration after Nees and Nake">
+            <img src="assets/grid-and-fan.svg" width="1360" height="880" fetchpriority="high" alt="A grid of tumbling squares meets fans of black and brown lines.">
           </a>
-        <figcaption>A pen plotter at work · AI-generated illustration</figcaption>
+        <figcaption>A grid and a fan · Illustration after Nees and Nake</figcaption>
       </figure>
     </section>
 
     <nav aria-label="Project sections">
-      <a href="#progen"><b>01</b> ProGen #65 <span aria-hidden="true">↓</span></a>
-      <a href="#drawings"><b>02</b> Nees and Nake <span aria-hidden="true">↓</span></a>
-      <a href="#ink"><b>03</b> AIR++ <span aria-hidden="true">↓</span></a>
+      <a href="#nees"><b>01</b> Georg Nees <span aria-hidden="true">↓</span></a>
+      <a href="#nake"><b>02</b> Frieder Nake <span aria-hidden="true">↓</span></a>
+      <a href="#studies"><b>03</b> Drawing studies <span aria-hidden="true">↓</span></a>
     </nav>
 
     <div class="gallery">
-      <section id="progen" aria-labelledby="progen-title">
+      <section id="nees" aria-labelledby="nees-title">
         <header>
-          <div class="label">01 <span>ProGen #65</span></div>
-          <h2 id="progen-title">One instruction, two drawings</h2>
+          <div class="label">01 <span>Georg Nees</span></div>
+          <h2 id="nees-title">A grid comes apart</h2>
         </header>
         <figure>
-          <div class="pair">
-            <a class="enlarge" href="assets/progen-artist.webp" data-title="ProGen #65 · Code by Aven-Le Zhou" aria-label="Enlarge ProGen #65 · Code by Aven-Le Zhou">
-            <img src="assets/progen-artist.webp" width="1320" height="1213" loading="lazy" alt="Broad orange, pink, violet and yellow curves weave densely across a dark frame.">
+          <a class="enlarge" href="assets/grid.svg?v=2" data-title="Study after Georg Nees" aria-label="Enlarge Study after Georg Nees">
+            <svg class="study" role="img" aria-label="A grid with progressively more tilted and displaced squares towards the bottom." xmlns="http://www.w3.org/2000/svg" width="720" height="456" viewBox="0 0 720 456" fill="none">
+  <title>Shifts and turns · A study after Georg Nees</title>
+  <rect width="720" height="456" fill="#f8f7f2"/>
+<g stroke="#161714" stroke-width="1.65">
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="79.5 64" data-shift="-0.00 -0.00" data-turn="0.00" transform="translate(79.50 64.00) rotate(0.00)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="130.5 64" data-shift="0.00 0.00" data-turn="0.00" transform="translate(130.50 64.00) rotate(0.00)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="181.5 64" data-shift="0.00 -0.00" data-turn="0.00" transform="translate(181.50 64.00) rotate(0.00)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="232.5 64" data-shift="0.00 0.00" data-turn="0.00" transform="translate(232.50 64.00) rotate(0.00)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="283.5 64" data-shift="0.00 -0.00" data-turn="0.00" transform="translate(283.50 64.00) rotate(0.00)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="334.5 64" data-shift="0.00 -0.00" data-turn="-0.00" transform="translate(334.50 64.00) rotate(-0.00)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="385.5 64" data-shift="-0.00 -0.00" data-turn="0.00" transform="translate(385.50 64.00) rotate(0.00)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="436.5 64" data-shift="0.00 0.00" data-turn="-0.00" transform="translate(436.50 64.00) rotate(-0.00)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="487.5 64" data-shift="0.00 0.00" data-turn="-0.00" transform="translate(487.50 64.00) rotate(-0.00)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="538.5 64" data-shift="-0.00 -0.00" data-turn="0.00" transform="translate(538.50 64.00) rotate(0.00)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="589.5 64" data-shift="-0.00 0.00" data-turn="0.00" transform="translate(589.50 64.00) rotate(0.00)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="640.5 64" data-shift="0.00 0.00" data-turn="-0.00" transform="translate(640.50 64.00) rotate(-0.00)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="79.5 115" data-shift="2.48 0.39" data-turn="-3.21" transform="translate(81.28 115.28) rotate(-3.21)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="130.5 115" data-shift="0.39 -0.57" data-turn="0.83" transform="translate(130.78 114.59) rotate(0.83)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="181.5 115" data-shift="2.44 -0.72" data-turn="-4.65" transform="translate(183.26 114.48) rotate(-4.65)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="232.5 115" data-shift="1.46 -1.89" data-turn="5.61" transform="translate(233.55 113.64) rotate(5.61)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="283.5 115" data-shift="-0.82 1.05" data-turn="5.46" transform="translate(282.91 115.76) rotate(5.46)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="334.5 115" data-shift="1.89 -2.02" data-turn="0.69" transform="translate(335.86 113.55) rotate(0.69)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="385.5 115" data-shift="-2.38 0.47" data-turn="-4.98" transform="translate(383.79 115.34) rotate(-4.98)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="436.5 115" data-shift="0.24 -1.77" data-turn="-3.89" transform="translate(436.67 113.72) rotate(-3.89)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="487.5 115" data-shift="0.27 -0.09" data-turn="4.66" transform="translate(487.69 114.93) rotate(4.66)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="538.5 115" data-shift="0.47 1.00" data-turn="-2.38" transform="translate(538.84 115.72) rotate(-2.38)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="589.5 115" data-shift="-1.42 0.88" data-turn="-0.29" transform="translate(588.47 115.63) rotate(-0.29)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="640.5 115" data-shift="0.25 -0.15" data-turn="-2.04" transform="translate(640.68 114.89) rotate(-2.04)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="79.5 166" data-shift="-5.59 -5.06" data-turn="-13.68" transform="translate(75.48 162.35) rotate(-13.68)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="130.5 166" data-shift="-6.34 -1.65" data-turn="-4.58" transform="translate(125.94 164.81) rotate(-4.58)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="181.5 166" data-shift="-0.47 0.87" data-turn="-1.30" transform="translate(181.16 166.63) rotate(-1.30)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="232.5 166" data-shift="-5.10 5.54" data-turn="-12.86" transform="translate(228.83 169.99) rotate(-12.86)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="283.5 166" data-shift="-4.90 2.68" data-turn="-10.56" transform="translate(279.97 167.93) rotate(-10.56)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="334.5 166" data-shift="-7.43 -2.02" data-turn="-9.31" transform="translate(329.15 164.54) rotate(-9.31)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="385.5 166" data-shift="2.99 1.23" data-turn="-10.91" transform="translate(387.66 166.89) rotate(-10.91)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="436.5 166" data-shift="1.55 3.91" data-turn="6.13" transform="translate(437.62 168.81) rotate(6.13)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="487.5 166" data-shift="1.56 2.42" data-turn="-12.81" transform="translate(488.63 167.74) rotate(-12.81)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="538.5 166" data-shift="-3.04 -4.79" data-turn="-0.88" transform="translate(536.31 162.55) rotate(-0.88)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="589.5 166" data-shift="-5.60 -5.38" data-turn="2.18" transform="translate(585.46 162.13) rotate(2.18)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="640.5 166" data-shift="-3.87 -3.30" data-turn="-15.35" transform="translate(637.71 163.62) rotate(-15.35)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="79.5 217" data-shift="-12.59 -3.87" data-turn="-2.17" transform="translate(70.43 214.21) rotate(-2.17)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="130.5 217" data-shift="-5.62 1.66" data-turn="24.71" transform="translate(126.45 218.20) rotate(24.71)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="181.5 217" data-shift="-3.66 6.84" data-turn="-21.32" transform="translate(178.86 221.93) rotate(-21.32)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="232.5 217" data-shift="-1.19 7.05" data-turn="-6.18" transform="translate(231.64 222.08) rotate(-6.18)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="283.5 217" data-shift="7.94 3.83" data-turn="5.11" transform="translate(289.22 219.76) rotate(5.11)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="334.5 217" data-shift="-0.79 -8.18" data-turn="0.53" transform="translate(333.93 211.11) rotate(0.53)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="385.5 217" data-shift="-4.87 10.44" data-turn="4.26" transform="translate(381.99 224.51) rotate(4.26)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="436.5 217" data-shift="2.80 -3.81" data-turn="-10.34" transform="translate(438.51 214.26) rotate(-10.34)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="487.5 217" data-shift="0.97 -8.45" data-turn="-4.18" transform="translate(488.20 210.91) rotate(-4.18)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="538.5 217" data-shift="5.26 -6.32" data-turn="-4.43" transform="translate(542.29 212.45) rotate(-4.43)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="589.5 217" data-shift="1.06 5.34" data-turn="3.03" transform="translate(590.27 220.84) rotate(3.03)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="640.5 217" data-shift="-2.77 8.06" data-turn="-2.69" transform="translate(638.50 222.81) rotate(-2.69)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="79.5 268" data-shift="-15.01 1.20" data-turn="15.35" transform="translate(68.70 268.87) rotate(15.35)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="130.5 268" data-shift="-9.81 3.68" data-turn="35.15" transform="translate(123.44 270.65) rotate(35.15)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="181.5 268" data-shift="10.60 -12.87" data-turn="31.76" transform="translate(189.13 258.73) rotate(31.76)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="232.5 268" data-shift="6.66 9.24" data-turn="30.04" transform="translate(237.29 274.65) rotate(30.04)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="283.5 268" data-shift="-12.44 -5.77" data-turn="-14.20" transform="translate(274.54 263.84) rotate(-14.20)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="334.5 268" data-shift="5.03 -3.06" data-turn="-30.37" transform="translate(338.12 265.80) rotate(-30.37)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="385.5 268" data-shift="-9.28 -0.91" data-turn="28.34" transform="translate(378.82 267.35) rotate(28.34)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="436.5 268" data-shift="8.27 12.58" data-turn="-10.33" transform="translate(442.45 277.06) rotate(-10.33)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="487.5 268" data-shift="-19.72 2.67" data-turn="-17.33" transform="translate(473.30 269.92) rotate(-17.33)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="538.5 268" data-shift="15.86 8.88" data-turn="27.16" transform="translate(549.92 274.39) rotate(27.16)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="589.5 268" data-shift="-0.60 -10.16" data-turn="-41.20" transform="translate(589.07 260.69) rotate(-41.20)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="640.5 268" data-shift="-12.48 2.74" data-turn="-12.49" transform="translate(631.51 269.97) rotate(-12.49)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="79.5 319" data-shift="-16.80 17.88" data-turn="57.60" transform="translate(67.40 331.87) rotate(57.60)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="130.5 319" data-shift="-28.36 4.54" data-turn="35.67" transform="translate(110.08 322.27) rotate(35.67)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="181.5 319" data-shift="-0.10 4.09" data-turn="10.55" transform="translate(181.43 321.95) rotate(10.55)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="232.5 319" data-shift="16.90 7.65" data-turn="44.39" transform="translate(244.67 324.51) rotate(44.39)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="283.5 319" data-shift="-21.34 15.65" data-turn="-51.46" transform="translate(268.14 330.27) rotate(-51.46)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="334.5 319" data-shift="21.96 -20.74" data-turn="-0.61" transform="translate(350.31 304.07) rotate(-0.61)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="385.5 319" data-shift="25.61 13.67" data-turn="-9.97" transform="translate(403.94 328.84) rotate(-9.97)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="436.5 319" data-shift="24.56 18.12" data-turn="-5.01" transform="translate(454.18 332.05) rotate(-5.01)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="487.5 319" data-shift="26.20 4.11" data-turn="-14.13" transform="translate(506.37 321.96) rotate(-14.13)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="538.5 319" data-shift="4.92 -17.05" data-turn="34.29" transform="translate(542.05 306.72) rotate(34.29)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="589.5 319" data-shift="1.07 9.22" data-turn="-46.04" transform="translate(590.27 325.64) rotate(-46.04)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="640.5 319" data-shift="9.97 -14.07" data-turn="11.56" transform="translate(647.68 308.87) rotate(11.56)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="79.5 370" data-shift="-7.45 18.26" data-turn="57.82" transform="translate(74.14 383.15) rotate(57.82)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="130.5 370" data-shift="10.87 -6.37" data-turn="48.10" transform="translate(138.33 365.41) rotate(48.10)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="181.5 370" data-shift="34.45 -16.06" data-turn="37.14" transform="translate(206.30 358.44) rotate(37.14)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="232.5 370" data-shift="31.85 -6.33" data-turn="-68.77" transform="translate(255.43 365.44) rotate(-68.77)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="283.5 370" data-shift="-35.68 20.89" data-turn="-72.60" transform="translate(257.81 385.04) rotate(-72.60)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="334.5 370" data-shift="-17.57 -19.54" data-turn="13.28" transform="translate(321.85 355.93) rotate(13.28)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="385.5 370" data-shift="36.14 2.85" data-turn="-9.47" transform="translate(411.52 372.05) rotate(-9.47)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="436.5 370" data-shift="5.53 27.55" data-turn="42.69" transform="translate(440.48 389.84) rotate(42.69)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="487.5 370" data-shift="34.15 -1.03" data-turn="26.10" transform="translate(512.09 369.26) rotate(26.10)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="538.5 370" data-shift="19.43 -7.75" data-turn="38.47" transform="translate(552.49 364.42) rotate(38.47)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="589.5 370" data-shift="13.40 4.58" data-turn="68.27" transform="translate(599.15 373.30) rotate(68.27)"/>
+    <rect x="-24.5" y="-24.5" width="49" height="49" data-origin="640.5 370" data-shift="-10.36 -15.23" data-turn="-74.22" transform="translate(633.04 359.04) rotate(-74.22)"/>
+  </g>
+</svg>
           </a>
-            <a class="enlarge" href="assets/progen-gpt.webp" data-title="ProGen #65 · Code by ChatGPT" aria-label="Enlarge ProGen #65 · Code by ChatGPT">
-            <img src="assets/progen-gpt.webp" width="1320" height="1320" loading="lazy" alt="Fine red, green, blue and yellow lines cross a white square with a pale border.">
-          </a>
-          </div>
-          <figcaption class="pair"><span>Code by Aven-Le Zhou</span><span>Code by ChatGPT</span></figcaption>
-        </figure>
-        <div class="copy">
-          <p>For <em>ProGen #65</em>, ChatGPT and I each wrote a program to interpret Sol LeWitt’s <a href="https://www.nga.gov/artworks/118039-wall-drawing-65-lines-not-short-not-straight-crossing-and-touching-drawn-random-using-four-colors" data-source="S47" target="_blank" rel="noopener"><em>Wall Drawing #65</em></a>. LeWitt called for “maximum density.” ChatGPT translated those two words into 2,000 curves. My broader strokes left less white space between the lines.</p>
-        </div>
-      </section>
-
-      <section id="drawings" aria-labelledby="drawings-title">
-        <header>
-          <div class="label">02 <span>Nees and Nake</span></div>
-          <h2 id="drawings-title">When does a grid come apart?</h2>
-        </header>
-        <figure>
-          <div class="pair">
-            <a class="enlarge" href="assets/grid.svg" data-title="Grid displacement · Illustrative variation after Georg Nees" aria-label="Enlarge Grid displacement · Illustrative variation after Georg Nees">
-            <img src="assets/grid.svg" width="600" height="600" loading="lazy" alt="A square grid breaks into a ring of tilted squares around a still centre.">
-          </a>
-            <a class="enlarge" href="assets/lines.svg" data-title="Line spacing · Illustrative variation after Frieder Nake" aria-label="Enlarge Line spacing · Illustrative variation after Frieder Nake">
-            <img src="assets/lines.svg" width="600" height="600" loading="lazy" alt="Four groups of brown and black straight lines fan out and overlap.">
-          </a>
-          </div>
-          <figcaption>Illustrative variations after Georg Nees’s <a href="https://onlinekatalog.kunsthalle-bremen.de/DE-MUS-027614/object/11801" data-source="S106" target="_blank" rel="noopener"><em>Schotter</em></a> and Frieder Nake’s <a href="https://www.lerandom.art/editorial/frieder-nake-on-machinic-miracles" data-source="S145" target="_blank" rel="noopener"><em>Geradenscharen, 12/7/65 Nr. 21</em></a>.</figcaption>
-        </figure>
-        <div class="copy">
-          <p>In Georg Nees’s <em>Schotter</em>, squares gradually slip out of alignment. In Frieder Nake’s <em>Geradenscharen</em>, I’m drawn to the changing spaces between straight lines.</p>
-          <p>What if the grid unravelled from the centre? A language model could suggest that idea, turn it into an instruction or write the code that moves each square.</p>
-        </div>
-      </section>
-
-      <section id="ink" aria-labelledby="ink-title">
-        <header>
-          <div class="label">03 <span>AIR++</span></div>
-          <h2 id="ink-title">When two lines meet</h2>
-        </header>
-        <figure>
-          <svg class="study" viewBox="0 0 1100 440" role="img" aria-labelledby="study-title study-desc">
-            <title id="study-title">One set of paths, two line widths</title>
-            <desc id="study-desc">Two fans of straight lines follow the same paths. As simulated ink spreads on the right, the white gaps close at the narrow ends.</desc>
-            <defs>
-              <path id="fan" d="M76.0 50.0L485.0 49.0 M459.0 390.0L50.0 391.0 M74.4 61.3L483.8 52.6 M460.6 378.7L51.2 387.4 M72.8 72.7L482.6 56.2 M462.2 367.3L52.4 383.8 M71.2 84.0L481.3 59.8 M463.8 356.0L53.7 380.2 M69.6 95.3L480.1 63.4 M465.4 344.7L54.9 376.6 M67.9 106.7L478.9 67.1 M467.1 333.3L56.1 372.9 M66.3 118.0L477.7 70.7 M468.7 322.0L57.3 369.3 M64.7 129.3L476.4 74.3 M470.3 310.7L58.6 365.7 M63.1 140.7L475.2 77.9 M471.9 299.3L59.8 362.1 M61.5 152.0L474.0 81.5 M473.5 288.0L61.0 358.5 M59.9 163.3L472.8 85.1 M475.1 276.7L62.2 354.9 M58.3 174.7L471.6 88.7 M476.7 265.3L63.4 351.3 M56.7 186.0L470.3 92.3 M478.3 254.0L64.7 347.7 M55.1 197.3L469.1 95.9 M479.9 242.7L65.9 344.1 M53.4 208.7L467.9 99.6 M481.6 231.3L67.1 340.4 M51.8 220.0L466.7 103.2 M483.2 220.0L68.3 336.8 M50.2 231.3L465.4 106.8 M484.8 208.7L69.6 333.2 M48.6 242.7L464.2 110.4 M486.4 197.3L70.8 329.6 M47.0 254.0L463.0 114.0 M488.0 186.0L72.0 326.0" fill="none" stroke-linecap="round"/>
-            </defs>
-            <rect width="535" height="440" fill="#f8f7f2"/>
-            <rect x="565" width="535" height="440" fill="#f8f7f2"/>
-            <use href="#fan" stroke="#181918" stroke-width="2.2"/>
-            <use href="#fan" x="565" stroke="#181918" stroke-width="5.3" id="spread-lines"/>
-          </svg>
-          <figcaption class="pair"><span>Plotter paths</span><span>Simulated ink spread</span></figcaption>
           <div class="adjustment" hidden>
-            <label for="spread">Ink spread</label>
-            <input type="range" min="0" max="100" value="50" step="1" id="spread">
-            <output for="spread">50%</output>
-            <button type="button" id="reset">Reset</button>
+            <label for="grid">Centre shift</label>
+            <input id="grid" type="range" min="0" max="100" value="72" step="1">
+            <output for="grid">72%</output>
+            <button type="button" aria-label="Reset centre shift">Reset</button>
           </div>
+          <figcaption><span>Study after Georg Nees</span> <a href="https://onlinekatalog.kunsthalle-bremen.de/DE-MUS-027614/object/11801" data-source="S106" target="_blank" rel="noopener">View <em>Schotter</em> (screenprint) ↗</a></figcaption>
         </figure>
         <div class="copy">
-          <p>In <a href="https://www.aven.cc/AIR-plus-plus/" data-source="S144" target="_blank" rel="noopener"><em>AIR++</em></a>, I’m exploring how a mark on paper might change a rule I develop with AI. My next step is to have a plotter trace the same paths on different papers.</p>
-          <p>If ink spreads until two lines meet, do I widen the gap or make that meeting the point of the next drawing?</p>
+          <p data-source="S121 S146">At the top of <em>Schotter</em>, twelve squares form a row. Further down, Nees allows each square more freedom to turn and shift.</p>
+          <p>If the squares turn but their centres stay put, can you still see the rows? Try moving the slider all the way to the left.</p>
+        </div>
+      </section>
+
+      <section id="nake" aria-labelledby="nake-title">
+        <header>
+          <div class="label">02 <span>Frieder Nake</span></div>
+          <h2 id="nake-title">A curve takes shape</h2>
+        </header>
+        <figure>
+          <a class="enlarge" href="assets/lines.svg?v=2" data-title="Study after Frieder Nake" aria-label="Enlarge Study after Frieder Nake">
+            <svg class="study" role="img" aria-label="Black and brown lines connect two opposite edges. Their intersections trace a curve." xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" fill="none">
+  <title>A fan of straight lines · A study after Frieder Nake</title>
+  <rect width="720" height="420" fill="#f8f7f2"/>
+<g stroke-width="1.55">
+    <line x1="67.00" y1="44.00" x2="647" y2="375.00" stroke="#141511"/>
+    <line x1="67.00" y1="50.91" x2="647" y2="361.65" stroke="#8c4828"/>
+    <line x1="67.00" y1="57.83" x2="647" y2="348.58" stroke="#8c4828"/>
+    <line x1="67.00" y1="64.74" x2="647" y2="335.77" stroke="#141511"/>
+    <line x1="67.00" y1="71.65" x2="647" y2="323.25" stroke="#141511"/>
+    <line x1="67.00" y1="78.57" x2="647" y2="311.00" stroke="#141511"/>
+    <line x1="67.00" y1="85.48" x2="647" y2="299.02" stroke="#8c4828"/>
+    <line x1="67.00" y1="92.39" x2="647" y2="287.32" stroke="#8c4828"/>
+    <line x1="67.00" y1="99.30" x2="647" y2="275.89" stroke="#141511"/>
+    <line x1="67.00" y1="106.22" x2="647" y2="264.73" stroke="#141511"/>
+    <line x1="67.00" y1="113.13" x2="647" y2="253.85" stroke="#141511"/>
+    <line x1="67.00" y1="120.04" x2="647" y2="243.25" stroke="#8c4828"/>
+    <line x1="67.00" y1="126.96" x2="647" y2="232.92" stroke="#8c4828"/>
+    <line x1="67.00" y1="133.87" x2="647" y2="222.86" stroke="#141511"/>
+    <line x1="67.00" y1="140.78" x2="647" y2="213.08" stroke="#141511"/>
+    <line x1="67.00" y1="147.70" x2="647" y2="203.57" stroke="#141511"/>
+    <line x1="67.00" y1="154.61" x2="647" y2="194.34" stroke="#8c4828"/>
+    <line x1="67.00" y1="161.52" x2="647" y2="185.38" stroke="#8c4828"/>
+    <line x1="67.00" y1="168.43" x2="647" y2="176.70" stroke="#141511"/>
+    <line x1="67.00" y1="175.35" x2="647" y2="168.29" stroke="#141511"/>
+    <line x1="67.00" y1="182.26" x2="647" y2="160.16" stroke="#141511"/>
+    <line x1="67.00" y1="189.17" x2="647" y2="152.30" stroke="#8c4828"/>
+    <line x1="67.00" y1="196.09" x2="647" y2="144.71" stroke="#8c4828"/>
+    <line x1="67.00" y1="203.00" x2="647" y2="137.40" stroke="#141511"/>
+    <line x1="67.00" y1="209.91" x2="647" y2="130.36" stroke="#141511"/>
+    <line x1="67.00" y1="216.83" x2="647" y2="123.60" stroke="#141511"/>
+    <line x1="67.00" y1="223.74" x2="647" y2="117.11" stroke="#8c4828"/>
+    <line x1="67.00" y1="230.65" x2="647" y2="110.90" stroke="#8c4828"/>
+    <line x1="67.00" y1="237.57" x2="647" y2="104.96" stroke="#141511"/>
+    <line x1="67.00" y1="244.48" x2="647" y2="99.30" stroke="#141511"/>
+    <line x1="67.00" y1="251.39" x2="647" y2="93.91" stroke="#141511"/>
+    <line x1="67.00" y1="258.30" x2="647" y2="88.79" stroke="#8c4828"/>
+    <line x1="67.00" y1="265.22" x2="647" y2="83.95" stroke="#8c4828"/>
+    <line x1="67.00" y1="272.13" x2="647" y2="79.38" stroke="#141511"/>
+    <line x1="67.00" y1="279.04" x2="647" y2="75.09" stroke="#141511"/>
+    <line x1="67.00" y1="285.96" x2="647" y2="71.08" stroke="#141511"/>
+    <line x1="67.00" y1="292.87" x2="647" y2="67.33" stroke="#8c4828"/>
+    <line x1="67.00" y1="299.78" x2="647" y2="63.86" stroke="#8c4828"/>
+    <line x1="67.00" y1="306.70" x2="647" y2="60.67" stroke="#141511"/>
+    <line x1="67.00" y1="313.61" x2="647" y2="57.75" stroke="#141511"/>
+    <line x1="67.00" y1="320.52" x2="647" y2="55.11" stroke="#141511"/>
+    <line x1="67.00" y1="327.43" x2="647" y2="52.74" stroke="#8c4828"/>
+    <line x1="67.00" y1="334.35" x2="647" y2="50.64" stroke="#8c4828"/>
+    <line x1="67.00" y1="341.26" x2="647" y2="48.82" stroke="#141511"/>
+    <line x1="67.00" y1="348.17" x2="647" y2="47.27" stroke="#141511"/>
+    <line x1="67.00" y1="355.09" x2="647" y2="46.00" stroke="#141511"/>
+    <line x1="67.00" y1="362.00" x2="647" y2="45.00" stroke="#8c4828"/>
+  </g>
+</svg>
+          </a>
+          <div class="adjustment" hidden>
+            <label for="lines">Endpoint shift</label>
+            <input id="lines" type="range" min="-100" max="100" value="88" step="2">
+            <output for="lines">88%</output>
+            <button type="button" aria-label="Reset endpoint shift">Reset</button>
+          </div>
+          <figcaption><span>Study after Frieder Nake</span> <a href="https://www.lerandom.art/editorial/frieder-nake-on-machinic-miracles" data-source="S145" target="_blank" rel="noopener">View <em>Geradenscharen</em> ↗</a></figcaption>
+        </figure>
+        <div class="copy">
+          <p data-source="S107 S145">A small fan of lines catches my eye in the upper left of <em>Geradenscharen, 12/7/65 Nr. 21</em>. Every stroke is straight, yet I see a curve where they cross.</p>
+          <p>In this study, move the endpoints on the right. Can you make the curve disappear?</p>
+        </div>
+      </section>
+
+      <section id="studies" aria-labelledby="studies-title">
+        <header>
+          <div class="label">03 <span>Drawing studies</span></div>
+          <h2 id="studies-title">From screen to paper</h2>
+        </header>
+        <figure>
+          <a class="enlarge" href="assets/plotter.webp" data-title="A pen plotter at work · AI-generated illustration" aria-label="Enlarge A pen plotter at work · AI-generated illustration">
+            <img src="assets/plotter.webp" width="1536" height="1024" loading="lazy" alt="A pen held by a plotter traces overlapping fans of black and blue lines.">
+          </a>
+          <figcaption>A pen plotter at work · AI-generated illustration</figcaption>
+        </figure>
+        <div class="copy">
+          <p>Could spreading ink obscure a row in Nees’s grid or bring out the curve in Nake’s fan? I want to plot both studies on different papers, keeping the pen paths fixed.</p>
+          <p>In <a href="https://www.aven.cc/AIR-plus-plus/" data-source="S144" target="_blank" rel="noopener"><em>AIR++</em></a>, I’ll explore how a robot’s marks might change the ideas, instructions and code I develop with AI.</p>
         </div>
       </section>
     </div>
   </main>
   <footer>
     <a href="https://www.aven.cc/">Aven-Le Zhou <span aria-hidden="true">↗</span></a>
-    <div><a href="https://www.aven.cc/AIR-plus-plus/" data-source="S144" target="_blank" rel="noopener">AIR++ <span aria-hidden="true">↗</span></a><a href="#top">Back to top ↑</a></div>
+    <a href="#top">Back to top ↑</a>
   </footer>
   <dialog aria-label="Image viewer">
     <button class="close" aria-label="Close image" autofocus>×</button>
